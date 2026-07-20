@@ -1,0 +1,7 @@
+# Development / CI dependencies (install on top of requirements.txt)
+-r requirements.txt
+pytest>=7.0,<9
+flake8>=6.0,<8
+black>=23.0,<25
+mypy>=1.5,<2
+pip-audit>=2.6,<3

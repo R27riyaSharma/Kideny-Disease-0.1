@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "kidney-disease-detection"
+version = "2.0.0"
+description = "End-to-end ML pipeline for Chronic Kidney Disease detection using XGBoost."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Riya Kumari"},
+]
+keywords = ["machine-learning", "xgboost", "kidney-disease", "healthcare", "classification"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.24,<3",
+    "pandas>=2.0,<3",
+    "scikit-learn>=1.3,<2",
+    "xgboost>=1.7,<3",
+    "matplotlib>=3.7,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0,<9",
+    "flake8>=6.0,<8",
+    "black>=23.0,<25",
+    "mypy>=1.5,<2",
+    "pip-audit>=2.6,<3",
+]
+
+[project.urls]
+Repository = "https://github.com/R27riyaSharma/Kideny-Disease-0.1"
+Issues = "https://github.com/R27riyaSharma/Kideny-Disease-0.1/issues"
+
+# -------------------------------------------------------------------------
+# Tool configuration
+# -------------------------------------------------------------------------
+
+[tool.black]
+line-length = 100
+target-version = ["py310", "py311", "py312"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+warn_unused_configs = true
+warn_return_any = true
+
+[tool.flake8]
+max-line-length = 100
+extend-ignore = ["E203", "W503"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

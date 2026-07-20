@@ -1,0 +1,28 @@
+# Auto detect text files and perform LF normalization
+* text=auto eol=lf
+
+# Source code
+*.py text diff=python
+*.md text diff=markdown
+*.yml text
+*.yaml text
+*.toml text
+*.txt text
+*.cfg text
+*.ini text
+
+# Binary / generated assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.ipynb linguist-language=Jupyter-Notebook
+
+# Archives
+*.gz binary
+*.zip binary
+
+# Prevent large files from showing diffs
+*.csv -diff
